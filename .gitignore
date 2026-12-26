@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+out/
+site/
+build/*
+!build/audio/
+build/audio/*
+!build/audio/asset_engine_score.wav
